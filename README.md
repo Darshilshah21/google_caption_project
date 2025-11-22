@@ -130,4 +130,4 @@ I built TravelGenie AI, a Gemini-powered multi-agent travel concierge system tha
 ✔ Context memory for personalization
 Users simply type a message like:
 "I need a 3N/4D couple trip from Ahmedabad to Goa between 4–7 Dec 2025, budget ₹1 lakh.”
-and the system automatically provides a ranked, curated, cost-based, personalized trip plan.
+and the system automatically provides a ranked, curated, cost-based, personalized trip plan."# google_caption_project" 
