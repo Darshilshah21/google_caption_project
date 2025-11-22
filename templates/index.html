@@ -1,0 +1,134 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Capstone Agent Concierge</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <style>
+      /* ----- Global Styling ----- */
+      * { box-sizing: border-box; }
+      body { 
+        font-family: 'Segoe UI', Arial, sans-serif; 
+        background: #eef2f7; 
+        padding: 30px;
+        display: flex;
+        justify-content: center;
+      }
+
+      #chat {
+        width: 100%;
+        max-width: 750px;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 14px;
+        box-shadow: rgba(0,0,0,0.08) 0px 4px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      #chat h2 {
+        text-align: center;
+        font-weight: 700;
+        margin: 0 0 8px;
+        color: #2d4356;
+      }
+
+      #messages {
+        height: 60vh;
+        overflow-y: auto;
+        padding-right: 4px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      /* ----- Chat Bubbles ----- */
+      .msg {
+        max-width: 85%;
+        padding: 10px 14px;
+        border-radius: 14px;
+        line-height: 1.45;
+        font-size: 15px;
+        white-space: pre-wrap;
+      }
+
+      .user {
+        background: #d7e7ff;
+        align-self: flex-end;
+        border-bottom-right-radius: 4px;
+      }
+
+      .agent {
+        background: #f4f4f7;
+        align-self: flex-start;
+        border-bottom-left-radius: 4px;
+      }
+
+      /* ----- Input Section ----- */
+      #input-area {
+        display: flex;
+        gap: 10px;
+        margin-top: 5px;
+      }
+
+      #input {
+        flex: 1;
+        padding: 12px;
+        font-size: 15px;
+        border-radius: 10px;
+        border: 1px solid #cfd6e1;
+        outline: none;
+        transition: border 0.2s ease;
+      }
+
+      #input:focus {
+        border-color: #3f8cff;
+      }
+
+      #send {
+        background: #3f8cff;
+        border: none;
+        color: white;
+        padding: 0 20px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.25s;
+      }
+
+      #send:hover {
+        background: #1f6fde;
+      }
+
+      #send:active {
+        transform: scale(0.96);
+      }
+
+      /* ----- Scrollbar Styling ----- */
+      #messages::-webkit-scrollbar {
+        width: 6px;
+      }
+      #messages::-webkit-scrollbar-thumb {
+        background: #c5cad4;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="chat">
+      <h2>Capstone Agent Concierge (demo)</h2>
+      <div id="messages"></div>
+
+      <!-- Input -->
+      <div id="input-area">
+        <input id="input" placeholder="Ask: find flights from DEL to BOM on 2025-12-01" />
+        <button id="send">Send</button>
+      </div>
+    </div>
+
+    <script src="/static/main.js"></script>
+  </body>
+</html>
